@@ -16,11 +16,11 @@
     "@astrojs/check": "^0.9.12",
     "@netlify/plugin-lighthouse": "^6.0.4",
     "@notionhq/client": "^2.3.0",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/probe-image-size": "^7.2.5",
     "astro-icon": "^1.2.0",
     "photoswipe": "^5.4.4",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "probe-image-size": "^7.5.0",
@@ -30,6 +30,6 @@
   },
   "dependencies": {
     "@iconify-json/mdi": "^1.2.3",
-    "astro": "^7.4.7"
+    "astro": "^7.4.13"
   }
 }
